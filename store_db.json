@@ -1,0 +1,66 @@
+[
+    {
+        "id": 1,
+        "title": "Gray Corner Sofa",
+        "price": 69.999,
+        "image": "диван 2.jpg",
+        "category": "Дивани",
+        "description": "Зручний та стильний диван для вашого життя."
+    },
+    {
+        "id": 2,
+        "title": "Wooden Coffee Table",
+        "price": 24.999,
+        "image": "Журнал 1.webp",
+        "category": "Столики",
+        "description": "Елегантний журнальний столик з натурального дерева."
+    },
+    {
+        "id": 3,
+        "title": "Wooden Bar Counter",
+        "price": 9.999,
+        "image": "барстойка 1.webp",
+        "category": "Стільці",
+        "description": "Сучасна барна стійка з натурального дерева для вашого дому."
+    },
+    {
+        "id": 4,
+        "title": "Gray Armchair",
+        "price": 14.999,
+        "image": "колесо 1.jpg",
+        "category": "Стільці",
+        "description": "Зручне та стильне крісло для вашого комфорту."
+    },
+    {
+        "id": 5,
+        "title": "Pipe-Lamp",
+        "price": 5.999,
+        "image": "лампа 2.webp",
+        "category": "Лампи",
+        "description": "Елегантна лампа з трубки для вашого дому."
+    },
+    {
+        "id": 6,
+        "title": "Black Floor Lamp",
+        "price": 9.999,
+        "image": "люстра 1.webp",
+        "category": "Лампи",
+        "description": "Сучасна підлогова лампа для вашого комфорту."
+    },
+    {
+        "id": 7,
+        "title": "Wooden Shelf",
+        "price": 39.999,
+        "image": "полка 1.png",
+        "category": "Полиці",
+        "description": "Елегантна полиця з натурального дерева для вашого дому."    
+    },
+    {
+        "id": 8,
+        "title": "Wooden Shelf",
+        "price": 34.999,
+        "image": "полка 2.png",
+        "category": "Полиці",
+        "description": "Елегантна полиця з натурального дерева для вашого дому."    
+    }
+]
